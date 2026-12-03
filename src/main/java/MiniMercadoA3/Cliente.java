@@ -5,6 +5,7 @@ public class Cliente {
     String nome;
     String telefone;
     String email;
+    String sovai;
 
     Cliente(String cpf, String nome, String telefone, String email) {
         this.cpf = cpf;
