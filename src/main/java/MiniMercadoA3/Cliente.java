@@ -1,6 +1,6 @@
 package MiniMercadoA3;
 
-public class Cliente {
+public class Cliente{
     String cpf;
     String nome;
     String telefone;
